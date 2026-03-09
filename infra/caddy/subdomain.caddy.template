@@ -1,0 +1,9 @@
+PROJECT_NAME.karl-remy.fr {
+    reverse_proxy localhost:PROJECT_PORT {
+        flush_interval -1
+    }
+
+    log {
+        output file /var/log/caddy/PROJECT_NAME.log
+    }
+}
